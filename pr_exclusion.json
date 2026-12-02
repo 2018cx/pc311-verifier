@@ -1,0 +1,24 @@
+{
+  "kind": "exclude_by_xor",
+  "coefficients": [
+    [
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "-1"
+    ]
+  ],
+  "upper_bound": "17/6",
+  "correlators": [
+    [
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "-1"
+    ]
+  ]
+}

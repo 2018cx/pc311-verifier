@@ -1,0 +1,14 @@
+{
+  "kind": "xor_upper_bound",
+  "coefficients": [
+    [
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "-1"
+    ]
+  ],
+  "upper_bound": "17/6"
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "quantum_correlator",
+  "correlators": [
+    [
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "-1"
+    ]
+  ]
+}

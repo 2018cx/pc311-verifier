@@ -1,0 +1,31 @@
+test_asymmetric_gram (test_verify.Certificates.test_asymmetric_gram) ... ok
+test_cannot_exclude_quantum_witness (test_verify.Certificates.test_cannot_exclude_quantum_witness) ... ok
+test_cli_duplicate_key_rejected (test_verify.Certificates.test_cli_duplicate_key_rejected) ... ok
+test_cli_scalar_input_rejected (test_verify.Certificates.test_cli_scalar_input_rejected) ... ok
+test_contestant_cannot_override_game (test_verify.Certificates.test_contestant_cannot_override_game) ... ok
+test_exact_boundary_zero_pivot (test_verify.Certificates.test_exact_boundary_zero_pivot) ... ok
+test_false_pr_gram_matching_cross_block (test_verify.Certificates.test_false_pr_gram_matching_cross_block) ... ok
+test_forged_smaller_bound (test_verify.Certificates.test_forged_smaller_bound) ... ok
+test_gram_nonunit (test_verify.Certificates.test_gram_nonunit) ... ok
+test_pr_is_excluded (test_verify.Certificates.test_pr_is_excluded) ... ok
+test_psd_against_independent_principal_minor_oracle (test_verify.Certificates.test_psd_against_independent_principal_minor_oracle) ... ok
+test_ragged_and_decimal_and_nonfinite (test_verify.Certificates.test_ragged_and_decimal_and_nonfinite) ... ok
+test_rank_two_singular_gram (test_verify.Certificates.test_rank_two_singular_gram) ... ok
+test_too_strong_bound (test_verify.Certificates.test_too_strong_bound) ... ok
+test_valid_upper (test_verify.Certificates.test_valid_upper) ... ok
+test_wrong_gram_binding (test_verify.Certificates.test_wrong_gram_binding) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.106s
+
+OK
+{"certified": "quantum_realizability_of_full_correlators", "valid": true}
+exit=0 expected=0
+{"bound": "17/6", "certified": "xor_upper_bound", "valid": true}
+exit=0 expected=0
+{"bound": "17/6", "certified": "nonquantum_full_correlators", "score": "4", "valid": true}
+exit=0 expected=0
+{"reason": "Gram matrix is not symmetric PSD", "valid": false}
+exit=1 expected=1
+{"reason": "dual slack is not PSD", "valid": false}
+exit=1 expected=1
