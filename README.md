@@ -34,6 +34,6 @@ The fixtures are original constructed controls, not new results. The known CHSH 
 This verifies only the bipartite full-correlator/XOR projection. It does not characterize general Bell distributions with arbitrary outcomes or nonzero marginals, and does not propose or prove the operational principle that PC-311 asks for. Acceptance as a restricted verifier is unconfirmed.
 
 - [Public PC-311 statement snapshot](https://raw.githubusercontent.com/OpenRSI-Foundation/openrsi-physics/319b750885274a1595f9124a24fc9b38edefec64/data/commons_founding.json), entry PC-311. The entry lists expert review, no existing machine checker.
-- [Cleve, Høyer, Toner and Watrous, Consequences and Limits of Nonlocal Strategies](https://arxiv.org/html/quant-ph/0404076v2), section 5.1, Tsirelson vector characterization and XOR-game optimization.
+- [Cleve, Høyer, Toner and Watrous, Consequences and Limits of Nonlocal Strategies](https://arxiv.org/html/quant-ph/0404076v2#S5.SS3), §5.3 (Theorem 4 and Proposition 5), Tsirelson vector characterization and XOR-game optimization.
 - [Information causality does not single out the set of quantum correlations](https://arxiv.org/html/2610.06604v1), context for the separation from the broader problem.
 - [Physics Commons contributor guide](https://github.com/OpenRSI-Foundation/physics-commons/blob/5c32f083113fe874bb668fb282fee8bbd13187ec/CONTRIBUTING.md) and [submission template](https://github.com/OpenRSI-Foundation/physics-commons/blob/5c32f083113fe874bb668fb282fee8bbd13187ec/.github/ISSUE_TEMPLATE/submit-solution.yml).
