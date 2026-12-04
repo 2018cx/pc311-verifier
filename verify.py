@@ -30,6 +30,24 @@ def rat(x):
     return Fraction(x)
 
 
+def decimal_integer(value):
+    """Render an integer exactly, keeping every native conversion small."""
+    sign = "-" if value < 0 else ""
+    value = abs(value)
+    parts = []
+    while value >= 10**9:
+        value, tail = divmod(value, 10**9)
+        parts.append(f"{tail:09d}")
+    return sign + str(value) + "".join(reversed(parts))
+
+
+def rational_output(value):
+    numerator = decimal_integer(value.numerator)
+    if value.denominator == 1:
+        return numerator
+    return numerator + "/" + decimal_integer(value.denominator)
+
+
 def vector(row, n, where):
     require(isinstance(row, list) and len(row) == n, f"{where}: wrong length")
     return [rat(x) for x in row]
@@ -98,13 +116,13 @@ def verify(target, certificate):
             for j in range(n):
                 slack[i][m+j] = slack[m+j][i] = -coefficients[i][j] / 2
         require(psd(slack), "dual slack is not PSD")
-        result = {"valid": True, "certified": "xor_upper_bound", "bound": str(bound)}
+        result = {"valid": True, "certified": "xor_upper_bound", "bound": rational_output(bound)}
         if kind == "exclude_by_xor":
             c = matrix(target["correlators"], m, n, "correlators")
             require(all(-1 <= v <= 1 for row in c for v in row), "correlator outside [-1,1]")
             score = sum((coefficients[i][j]*c[i][j] for i in range(m) for j in range(n)), Fraction(0))
             require(score > asserted, "target does not strictly exceed its certified upper bound")
-            result.update(certified="nonquantum_full_correlators", score=str(score))
+            result.update(certified="nonquantum_full_correlators", score=rational_output(score))
         return result
     raise Invalid("unknown certification kind")
 
